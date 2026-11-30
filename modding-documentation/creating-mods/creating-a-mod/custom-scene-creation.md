@@ -12,27 +12,27 @@ description: >-
 
 First, make sure you've updated your game files and game assets! Once you've done so you may begin with clicking on the `PugMod` menu option at the top, and proceeding to `Open Mod SDK Window`.
 
-<figure><img src="../../.gitbook/assets/image (29).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (84).png" alt=""><figcaption></figcaption></figure>
 
 You should then proceed to the `Mod Management` tab and enter a name for your new mod, once you've set a name you may press `Create Mod`. This may take a few minutes while Unity creates your new mod.
 
-<figure><img src="../../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (85).png" alt=""><figcaption></figcaption></figure>
 
 After Unity has finished processing, you will notice that in your assets you now have a new folder named after your mod, everything within this folder will be built into your mod later down the line.
 
-<figure><img src="../../.gitbook/assets/image (31).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (86).png" alt=""><figcaption></figcaption></figure>
 
 Double click your mod's folder, and then double click the `Data` folder. Inside of it you will see an asset which you should click once in order to open it up in the inspector window. Once you've done so, click `Open Scriptable Data Editor`. If the Scriptable Data window is already open next to the Inspector window, you may click that instead.
 
-<figure><img src="../../.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (87).png" alt=""><figcaption></figcaption></figure>
 
 After navigating to the Scriptable Data Editor Window you will need to select your mod's directory, you can do so by clicking on `Data` next to the `Data Blocks` label and then selecting your mod's directory.
 
-<figure><img src="../../.gitbook/assets/image (33).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (88).png" alt=""><figcaption></figcaption></figure>
 
 You'll then need to navigate to the `Custom Scene` type, you can do so by pressing the dropdown right below the directory dropdown, pressing the `<` arrow if needed and selecting `Custom Scene`.
 
-<figure><img src="../../.gitbook/assets/image (34).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (89).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -42,11 +42,11 @@ You'll then need to navigate to the `Custom Scene` type, you can do so by pressi
 
 Next press the `+` sign and select `Data Block`. You'll have to name the scene and then press enter to save.
 
-<figure><img src="../../.gitbook/assets/image (35).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (90).png" alt=""><figcaption></figcaption></figure>
 
 You will now create your custom scene! Press `Create scene from template`.
 
-<figure><img src="../../.gitbook/assets/image (36).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (91).png" alt=""><figcaption></figcaption></figure>
 
 Once your custom scene is created, you'll notice that there are a few interesting fields, namely:
 
@@ -55,25 +55,25 @@ Once your custom scene is created, you'll notice that there are a few interestin
 
 The rest of the settings are advanced use cases, so we won't cover them in this guide, although if you've installed your custom scene mod and can't spawn your scene, I'd recommend pressing `Reprocess this scene`.
 
-<figure><img src="../../.gitbook/assets/image (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (92).png" alt=""><figcaption></figcaption></figure>
 
 You may now exit out of the Scriptable Data Editor Window and press `Open Tile Editor Window`.
 
-<figure><img src="../../.gitbook/assets/image (38).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (93).png" alt=""><figcaption></figcaption></figure>
 
 This will open up the custom scene creation window, which you can use to customize your custom scene. If you'd like to zoom in or zoom out you may use the mouse scroll wheel. To move your camera around you can use `WASD` or mouse keys alongside your right mouse click to control the camera angle.
 
 You will notice some errors in the console log, these are harmless and can be ignored, and will be removed in a future version.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (39).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (94).png" alt=""><figcaption></figcaption></figure>
 
 You may for example select the dirt ground icon, select the `Fill` button and press your left mouse key in the scene to draw.
 
-<figure><img src="../../.gitbook/assets/image (40).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
 
 You'll notice that some highlights are green, while some are yellow. A green highlight indicates that a new block will be placed, and yellow indicates that an existing block will be replaced. There's also a red highlight which indicates that a tile cannot be placed in the red highlighted area.
 
-<figure><img src="../../.gitbook/assets/image (41).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (96).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -89,7 +89,7 @@ In the Tile palette section, you'll also be able to see all small details that c
 
 You'll notice that some of these are also separated by color. So if you'd like to use a specific colored tile, then you'll need to select the correct color before placing it in your scene.
 
-<figure><img src="../../.gitbook/assets/image (42).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (97).png" alt=""><figcaption></figcaption></figure>
 
 #### Favorite Tiles
 
@@ -105,7 +105,7 @@ You can also search for Placeable Objects by name, instead of using the dropdown
 
 Some of these items will not be placeable objects that'll occupy a tile, such as armor or swords.
 
-<figure><img src="../../.gitbook/assets/image (43).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (98).png" alt=""><figcaption></figcaption></figure>
 
 ### Available tools
 
@@ -153,7 +153,7 @@ Clicking on any placed tile or prefab in the scene view automatically samples it
 
 By heading over to `Actions` in the top right corner of the custom scene creation window and pressing `Keyboard Shortcuts` you may see all the available shortcuts for using these tools more seamlessly. Those which have a dropdown may be re-key bound.
 
-<figure><img src="../../.gitbook/assets/image (44).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (99).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -165,7 +165,7 @@ To build your custom scene you should proceed back to the Mod SDK Window, by pre
 
 You will receive a pop-up asking you if you would like for your custom scene to be processed, you should select `Ok`. Once your custom scene has been processed you may press `Ok` again, your mod will now be built for you locally.
 
-<figure><img src="../../.gitbook/assets/image (45).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (100).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -177,11 +177,11 @@ To test your custom scene in-game you should install the `Mod Utilies` mod as we
 
 Then, in-game you will be able to press `Ctrl+x` to open up the developer console, and enter `modding.spawnCustomScene Mod_{sceneName}` . <br>
 
-<figure><img src="../../.gitbook/assets/image (47).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
 
 This will spawn your custom scene in-game!&#x20;
 
-<figure><img src="../../.gitbook/assets/image (48).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (103).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -193,12 +193,12 @@ To publish your custom scene you should open the `Steam Workshop` tab in the Mod
 
 From now on forth will be able to update your mod's tags, visibility, description, title or contents by adjusting any of these fields and pressing `Update Mod on Steam Workshop`.
 
-<figure><img src="../../.gitbook/assets/image (49).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (104).png" alt=""><figcaption></figcaption></figure>
 
 Once it has been uploaded, you can press `Go to Mod page` to go to your mod's page on Steam Workshop.&#x20;
 
 Other players will now be able to download and use your scene in-game by subscribing to this mod.
 
-<figure><img src="../../.gitbook/assets/image (50).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (105).png" alt=""><figcaption></figcaption></figure>
 
 </details>

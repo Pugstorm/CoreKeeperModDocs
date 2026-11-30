@@ -14,11 +14,11 @@ description: >-
 
 Head over to the PugMod window in Unity and select `Open Mod SDK Window`.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (71).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (126).png" alt=""><figcaption></figcaption></figure>
 
 Then head over to the Mod Settings tab and select `New Mod`. Afterwards name your mod and press `Create`.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (72).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (127).png" alt=""><figcaption></figcaption></figure>
 
 This will generate a mod folder including a scriptable object containing the mods' build settings under the `Assets\<YourModNameFolder>` path.&#x20;
 
@@ -30,7 +30,7 @@ A script assembly will also be generated which'll reference all of the games' as
 
 To create a script for your mod, head over to `Assets\<YourModNameFolder>` and inside of it right click, then select `Create > MonoBehaviour Script`.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (73).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (128).png" alt=""><figcaption></figcaption></figure>
 
 This will cause Unity to recompile, which is expected and can take a few minutes.&#x20;
 
@@ -239,7 +239,7 @@ The main restricted parts are:
 
 You can disable these limitations by finding the Mod Builder Settings Scriptable Object instance in your Assets folder, it will be named after your mods' folder. Once you've located it, check **Skip Safety Checks** and **Accesses Extra Assemblies**. The downside of this is that your built mod will be marked with a tag informing mod users that these assemblies have skipped safety checks and may access other assemblies.
 
-<figure><img src="../../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (42).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -249,7 +249,7 @@ A prefab in Unity is a game object which holds data, for example the rotation of
 
 To create a prefab for your mod, head over to `Assets/<YourModNameFolder>` and inside of it right click, then select `Create > Scene > Prefab`.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (74).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (129).png" alt=""><figcaption></figcaption></figure>
 
 The most common purpose if a prefab is to implement components that will determine how, for example, an item behaves in-game.
 
@@ -265,34 +265,34 @@ You can also select the type of Object Type you want it to be, which affects its
 
 Rarity can be set via the rarity drop-down.
 
-<figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
 
 **Inventory Item Authoring** - this component will determine if your item is stackable in the players' inventory, what the sell value or buy value should be, the items' lootsprite, crafting settings, and more.
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
 
 **Durability Authoring** - you can use this component to determine how high or low the durability/reinforce cost of your item will be, this is mostly relevant if the item that you're making is a weapon or some sort of equipment.
 
-<figure><img src="../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
 **Cooldown Authoring** - determines the cooldown of the item when used in Handheld item slots (1-9 keys).
 
-<figure><img src="../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
 
 **Gives Conditions When Equipped Authoring** - this component determines what "stats" your item should have, as an example +5% crit chance, +40% melee attack speed, +9001% damage against bosses.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
 
 **Weapon Damage Authoring** - here you can adjust the damage scaling for the item by modifying the damage multiplier, this is only relevant for weapons. Make sure that if you select magic/ranged that your object Type in Object Authoring also matches by using "Range Weapon" which counts for both Ranged and Magic weapons.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
 
 **Localization Authoring** - This will be the key to translate your item, which you'll need to match in your localization file. Core Keeper localization uses TextDataBlocks. Language Genders can be left empty.
 
-<figure><img src="../../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
 
 **Secondary Use Authoring** - Mostly relevant for tools and weapons, this can enable a weapon such as a sword to have a secondary on-use ability which'll by default be right click.&#x20;
 
-<figure><img src="../../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}

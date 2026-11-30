@@ -9,7 +9,7 @@ It is not recommended to uninstall them from this folder as this can cause desyn
 {% endhint %}
 
 If you'd like to uninstall a mod then head on over to our Steam Workshop, open the "Your Files" dropdown on the right side of the page and click "Subscribed Items".\
-![](<../.gitbook/assets/image (27).png>)
+![](<../.gitbook/assets/image (82).png>)
 
 Here you can view all installed mods and unsubscribe from them individually or from all at once.
 
